@@ -19,7 +19,7 @@ run-notebook:
 	marimo edit hello_diffusion.py
 
 run-jupyterlab:
-	jupyter lab
+	jupyter lab hello_diffusion.ipynb
 
 install-ipykernel:
 	python -m ipykernel install --user --name hello_diffusion --display-name "hello_diffusion"
